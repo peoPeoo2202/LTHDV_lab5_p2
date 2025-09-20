@@ -1,0 +1,25 @@
+{
+  "name": "session-cookie-demo",
+  "version": "1.0.0",
+  "description": "Node.js + Express app for testing Session and Cookie functionality",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": ["nodejs", "express", "session", "cookie", "authentication"],
+  "author": "Nguyen Quang Khai",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "cookie-parser": "^1.4.6",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
